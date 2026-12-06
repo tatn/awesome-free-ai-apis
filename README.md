@@ -7,6 +7,23 @@
 
 ## List of Free Resources
 
+### [AetherComputee](https://aethercomputee.com)
+
+- 5M tokens/day, 50M tokens/month (no credit card required) + 20 free req/day on `claude-fable-5.2`
+- OpenAI-compatible (`https://api.aethercomputee.com/v1`) and Anthropic-compatible (`/v1/messages`)
+- 200K context window, 128K max output
+
+#### Models
+
+- deepseek-v4.1-flash
+- glm-5.3-flash
+- mimo-2.6-flash
+- gpt-6-luna
+- claude-fable-5.2
+
+#### Reference Pages
+- [AetherComputee](https://aethercomputee.com)
+
 ###  [Google AI Studio](https://aistudio.google.com/)
 
 -	Gemini 3 Flash	20 requests/day	5 requests/minute	250K tokens/minute
