@@ -6,6 +6,8 @@
 </p>
 
 ## List of Free Resources
+  * [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint. Free unlimited tier with 21 keyless free models, no API key required, no credit card. [#opensource](https://github.com/grexlabs/Grexlabs)
+
 
 ###  [Google AI Studio](https://aistudio.google.com/)
 
